@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>snowsql/bootstrap/1.2/linux_x86_64/snowsql-linux_x86_64.bash</Key><RequestId>5Z455FSQHN5NRT39</RequestId><HostId>w4U56eNXWsQAZOTDitEpEmt+WkRopH1OtkEBYkuizdf+AQAXt4fJ/ZI2pnbgNPg9VYDQQbdlD7U=</HostId></Error>
